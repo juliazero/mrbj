@@ -3,14 +3,6 @@
   "timestamp": 1756002765.0,
   "versions": [
     {
-      "timestamp": 1789768955.0,
-      "version": "v2.5",
-      "versionCode": 132352,
-      "zipUrl": "https://juliazero.github.io/mrbj/modules/com.chiller3.msd/v2.5_132352.zip",
-      "changelog": "https://juliazero.github.io/mrbj/modules/com.chiller3.msd/v2.5_132352.md",
-      "size": 4146040
-    },
-    {
       "timestamp": 1794086289.0,
       "version": "v2.6",
       "versionCode": 132608,
@@ -25,6 +17,14 @@
       "zipUrl": "https://juliazero.github.io/mrbj/modules/com.chiller3.msd/v2.7_132864.zip",
       "changelog": "https://juliazero.github.io/mrbj/modules/com.chiller3.msd/v2.7_132864.md",
       "size": 3863102
+    },
+    {
+      "timestamp": 1796180878.0,
+      "version": "v2.8",
+      "versionCode": 133120,
+      "zipUrl": "https://juliazero.github.io/mrbj/modules/com.chiller3.msd/v2.8_133120.zip",
+      "changelog": "https://juliazero.github.io/mrbj/modules/com.chiller3.msd/v2.8_133120.md",
+      "size": 3873857
     }
   ]
 }
