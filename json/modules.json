@@ -9,7 +9,7 @@
   "description": "My small modules repo.",
   "metadata": {
     "version": 1,
-    "timestamp": 1797399780.938222
+    "timestamp": 1797439953.33649
   },
   "modules": [
     {
@@ -319,8 +319,8 @@
     {
       "id": "playintegrityfix",
       "name": "Play Integrity Fix [INJECT]",
-      "version": "v4.9-inject-s",
-      "versionCode": 490,
+      "version": "v4.10-inject-s",
+      "versionCode": 4100,
       "author": "chiteroman, KOWX712",
       "description": "Universal modular fix for Play Integrity on devices running Android 8-17",
       "categories": [
@@ -331,8 +331,8 @@
       "readme": "https://raw.githubusercontent.com/KOWX712/PlayIntegrityFix/refs/heads/master/README.md",
       "verified": true,
       "added": 0,
-      "timestamp": 1792073460.0,
-      "size": 692511,
+      "timestamp": 1797400650.0,
+      "size": 700760,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -356,14 +356,6 @@
       },
       "versions": [
         {
-          "timestamp": 1783849380.0,
-          "version": "v4.7-1-inject-s",
-          "versionCode": 471,
-          "zipUrl": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.7-1-inject-s_471.zip",
-          "changelog": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.7-1-inject-s_471.md",
-          "size": 660329
-        },
-        {
           "timestamp": 1791812983.0,
           "version": "v4.8-inject-s",
           "versionCode": 480,
@@ -378,6 +370,14 @@
           "zipUrl": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.9-inject-s_490.zip",
           "changelog": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.9-inject-s_490.md",
           "size": 692511
+        },
+        {
+          "timestamp": 1797400650.0,
+          "version": "v4.10-inject-s",
+          "versionCode": 4100,
+          "zipUrl": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.10-inject-s_4100.zip",
+          "changelog": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.10-inject-s_4100.md",
+          "size": 700760
         }
       ]
     },

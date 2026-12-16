@@ -3,14 +3,6 @@
   "timestamp": 1752336725.0,
   "versions": [
     {
-      "timestamp": 1783849380.0,
-      "version": "v4.7-1-inject-s",
-      "versionCode": 471,
-      "zipUrl": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.7-1-inject-s_471.zip",
-      "changelog": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.7-1-inject-s_471.md",
-      "size": 660329
-    },
-    {
       "timestamp": 1791812983.0,
       "version": "v4.8-inject-s",
       "versionCode": 480,
@@ -25,6 +17,14 @@
       "zipUrl": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.9-inject-s_490.zip",
       "changelog": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.9-inject-s_490.md",
       "size": 692511
+    },
+    {
+      "timestamp": 1797400650.0,
+      "version": "v4.10-inject-s",
+      "versionCode": 4100,
+      "zipUrl": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.10-inject-s_4100.zip",
+      "changelog": "https://juliazero.github.io/mrbj/modules/playintegrityfix/v4.10-inject-s_4100.md",
+      "size": 700760
     }
   ]
 }
